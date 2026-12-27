@@ -1,0 +1,7 @@
+services:
+  ecommerce-app:
+    image: arunar86/ecommerce-dev:latest
+    container_name: ecommerce-dev
+    ports:
+      - "80:80"
+    restart: unless-stopped
