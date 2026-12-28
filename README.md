@@ -96,3 +96,45 @@ devops-build/
 ├── deploy.sh
 ├── .dockerignore
 └── README.md
+
+---
+
+## Project Screenshots
+
+### 1. Live E-Commerce Application
+![Live Application](<docs/screenshots/1. Live E-commerce application.png>)
+
+### 2. GitHub Repository – Development Branch
+![GitHub Dev](<docs/screenshots/2.1 GitHub repository - Dev.png>)
+
+### 3. GitHub Repository – Production Branch
+![GitHub Master](<docs/screenshots/2.1 GitHub repository - Master.png>)
+
+### 4. Docker Hub – Development Repository
+![Docker Hub Dev](<docs/screenshots/3. Docker Hub Dev repository.png>)
+
+### 5. Docker Hub – Production Repository
+![Docker Hub Prod](<docs/screenshots/4. Docker Hub Prod repository.png>)
+
+### 6. Jenkins – Development Pipeline Success
+![Jenkins Dev](<docs/screenshots/5. Jenkins Dev pipeline success.png>)
+
+### 7. Jenkins – Production Pipeline Success
+![Jenkins Prod](<docs/screenshots/6. Jenkins Prod pipeline success.png>)
+
+### 8. GitHub Webhook Successful Delivery
+![GitHub Webhook](<docs/screenshots/7. GitHub Webhook successful delivery.png>)
+
+### 9. AWS EC2 Instance Details
+![AWS EC2](<docs/screenshots/8. AWS EC2 instance details.png>)
+
+### 10. Production Docker Container – Healthy
+![Docker Health](<docs/screenshots/9. EC2 docker ps showing healthy.png>)
+
+### 11. HTTP 200 Response
+![HTTP Response](<docs/screenshots/10. HTTP 200 response.png>)
+
+### 12. UptimeRobot Monitoring Dashboard
+![UptimeRobot](<docs/screenshots/11.UptimeRobot dashboard.png>)
+
+---
